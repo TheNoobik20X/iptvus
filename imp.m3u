@@ -9,8 +9,6 @@ https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 http://portal.ott.pink/C5UK_1plus1SD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78BA2C13
 #EXTINF:-1 tvg-name="Інтер HD" group-title="Україна-27.11",Інтер HD
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
-#EXTINF:-1 tvg-name="Бігуді" group-title="Україна-27.11",Бігуді
-https://live.uspeh.my/9328/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="К2 HD" group-title="Україна-27.11",К2 HD
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Kyiv" group-title="Україна-27.11",Kyiv
